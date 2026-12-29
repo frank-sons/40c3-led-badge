@@ -1,0 +1,10 @@
+# Drittcode: wird von start.sh nachgeladen (GPL-2.0, nicht Teil dieses Repos)
+vendor/
+.venv/
+__pycache__/
+dist/
+.DS_Store
+.claude/
+docs/superpowers/
+mydesigns.json
+*.tar.gz
