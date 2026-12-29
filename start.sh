@@ -8,7 +8,7 @@ case "$(uname -s)" in
   Linux)  USB_PKG=pyusb;  USB_MOD=usb.core ;;
   *)      USB_PKG=hidapi; USB_MOD=hid ;;
 esac
-check="import PIL, $USB_MOD"
+check="import PIL, bleak, $USB_MOD"
 
 ./fetch-tool.sh || exit 1
 
@@ -16,7 +16,7 @@ if ! .venv/bin/python -c "$check" 2>/dev/null; then
   command -v python3 >/dev/null || { echo "python3 fehlt. Debian/Ubuntu: sudo apt install python3 python3-venv"; exit 1; }
   echo "Erster Start: richte Python-Umgebung ein (braucht einmal Internet) ..."
   python3 -m venv --clear .venv || { echo "venv fehlt. Debian/Ubuntu: sudo apt install python3-venv"; exit 1; }
-  .venv/bin/pip install -q pillow "$USB_PKG" || { echo "Installation fehlgeschlagen. Internet?"; exit 1; }
+  .venv/bin/pip install -q pillow bleak "$USB_PKG" || { echo "Installation fehlgeschlagen. Internet?"; exit 1; }
   .venv/bin/python -c "$check" || exit 1
 fi
 
