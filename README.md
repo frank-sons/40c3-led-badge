@@ -49,6 +49,16 @@ Die Oberflaeche oeffnet sich unter <http://127.0.0.1:8040> und ist nur vom eigen
 Fragt nach dem sudo-Passwort und erlaubt allen lokalen Benutzern den Zugriff auf genau dieses Geraet.
 Danach das Badge ab- und wieder anstecken.
 
+## Als App bauen (ohne Installation)
+
+    ./build.sh
+
+Auf dem Mac entsteht `dist/40C3-Badge.app` zum Doppelklicken, Python und alle Bibliotheken stecken darin.
+Beendet wird sie ueber **App beenden** oder das Dock-Symbol. Eigene Designs liegen in `mydesigns.json` neben der App.
+Das Ergebnis laeuft nur auf der Art von Rechner, auf der gebaut wurde (z.B. Mac mit Apple-Chip).
+Hilfsdateien liegen beim Bauen in `.build` und werden danach geloescht. Unter Linux ist der Bau nicht getestet.
+Die gebaute App enthaelt das FOSSASIA-Tool: beim Weitergeben gilt fuer sie die GPL-2.0.
+
 ## Bedienung
 
 1. Design anklicken: Es landet im naechsten freien Slot.
@@ -131,6 +141,7 @@ Zeichensatz der Karten: `A-Z 0-9 - $ _ / | ? % < > # . ! : '` und Leerzeichen (k
 | `ui.py` | Weboberflaeche (nur Python-Standardbibliothek plus Pillow) |
 | `badge_ble.py` | Bluetooth-Upload |
 | `test_badge.py` | Tests ohne echtes Badge: `.venv/bin/python -m unittest test_badge` |
+| `badge_app.py`, `badge.spec`, `build.sh` | Fertige App bauen |
 | `designs.py`, `office.py`, `extras.py` | Design-Katalog |
 | `editor.py` | Pixel-Editor und Speicher fuer eigene Designs |
 | `make_gfx.py`, `gfx/`, `upload.sh` | Standard-Set ohne Oberflaeche |
