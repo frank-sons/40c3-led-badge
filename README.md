@@ -129,4 +129,4 @@ Das Upload-Tool [fossasia/led-name-badge-ls32](https://github.com/fossasia/led-n
 (GPL-2.0) liegt **nicht** in diesem Repo. `start.sh` laedt es beim ersten Start von GitHub nach
 `vendor/badge`; die Rechte daran liegen bei den dortigen Autoren. Pillow und hidapi/pyusb werden
 per `pip` nachgeladen. Alle Designs in diesem Repo sind selbst gezeichnet.
-Dieses Repo hat noch keine eigene Lizenzdatei.
+Der Code dieses Repos steht unter der [MIT-Lizenz](LICENSE). Das Upload-Tool wird nur als eigenes Programm aufgerufen und bleibt unter seiner GPL-2.0.
