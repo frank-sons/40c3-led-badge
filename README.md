@@ -116,12 +116,12 @@ Zeichensatz der Karten: `A-Z 0-9 - $ _ / | ? % < > # . ! : '` und Leerzeichen (k
 
 | Datei | Inhalt |
 |---|---|
-| `start.sh`, `install-udev.sh` | Einrichtung und Start |
+| `start.sh`, `fetch-tool.sh`, `install-udev.sh` | Einrichtung und Start |
 | `ui.py` | Weboberflaeche (nur Python-Standardbibliothek plus Pillow) |
 | `designs.py`, `office.py`, `extras.py` | Design-Katalog |
 | `editor.py` | Pixel-Editor und Speicher fuer eigene Designs |
 | `make_gfx.py`, `gfx/`, `upload.sh` | Standard-Set ohne Oberflaeche |
-| `vendor/badge/` | USB-Upload-Tool von FOSSASIA, wird von `start.sh` nachgeladen (nicht im Repo) |
+| `vendor/badge/` | USB-Upload-Tool von FOSSASIA, wird von `fetch-tool.sh` in festem Stand nachgeladen (nicht im Repo) |
 
 ## Lizenz und Drittcode
 
